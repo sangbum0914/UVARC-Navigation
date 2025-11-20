@@ -87,15 +87,3 @@ This algorithm starts with INS/GNSS and master, and switches to VIO or LIO if bo
 ros2 launch master_package master_package_launch.py
 ```
 
-
-
-### 3. Sample
-
-This is sample bag file 
-
-or Sample bag file can be downloaded from here
-
-
-
-10월 21일 bag file 공유해 줄 수 있는 수단 고민 좀 부탁행
-

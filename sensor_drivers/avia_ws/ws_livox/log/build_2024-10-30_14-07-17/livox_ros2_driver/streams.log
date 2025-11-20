@@ -1,0 +1,168 @@
+[0.003s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver
+[0.026s] -- The C compiler identification is GNU 11.4.0
+[0.049s] -- The CXX compiler identification is GNU 11.4.0
+[0.053s] -- Detecting C compiler ABI info
+[0.082s] -- Detecting C compiler ABI info - done
+[0.085s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.085s] -- Detecting C compile features
+[0.085s] -- Detecting C compile features - done
+[0.087s] -- Detecting CXX compiler ABI info
+[0.122s] -- Detecting CXX compiler ABI info - done
+[0.126s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.126s] -- Detecting CXX compile features
+[0.126s] -- Detecting CXX compile features - done
+[0.127s] -- livox_ros2_driver version: 0.0.1
+[0.127s] -- Found ament_cmake_auto: 1.3.10 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.196s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.281s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.283s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.286s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.291s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.298s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.323s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.325s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.364s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.376s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.392s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.397s] -- Looking for pthread.h
+[0.429s] -- Looking for pthread.h - found
+[0.429s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.462s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.462s] -- Found Threads: TRUE  
+[0.550s] -- Checking for module 'eigen3'
+[0.556s] --   Found eigen3, version 3.4.0
+[0.569s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.569s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.589s] -- Checking for module 'flann'
+[0.594s] --   Found flann, version 1.9.1
+[0.609s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.609s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.045s] -- Checking for module 'libusb-1.0'
+[1.051s] --   Found libusb-1.0, version 1.0.25
+[1.065s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.065s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.087s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.157s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.159s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.162s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.227s] -- Found Qhull version 8.0.2
+[1.293s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.356s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[1.356s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[1.356s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[1.357s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[1.357s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[1.357s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[1.358s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[1.358s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[1.358s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[1.359s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[1.359s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[1.359s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[1.360s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[1.360s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[1.360s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[1.361s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[1.361s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[1.362s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[1.362s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[1.362s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[1.363s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[1.363s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[1.372s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[1.372s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[1.372s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[1.386s] [33mCMake Warning (dev) at CMakeLists.txt:33 (find_package):
+[1.386s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.386s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.386s]   command to set the policy and suppress this warning.
+[1.386s] 
+[1.386s]   CMake variable PCL_ROOT is set to:
+[1.386s] 
+[1.386s]     /usr
+[1.386s] 
+[1.386s]   For compatibility, CMake is ignoring the variable.
+[1.386s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.386s] [0m
+[1.389s] -- Found livox_sdk: /usr/local/include  
+[1.391s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[1.392s] -- Checking for module 'apr-1'
+[1.393s] --   No package 'apr-1' found
+[1.399s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.407s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.409s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.409s] -- Configured cppcheck include dirs: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/common;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/common/rapidjson;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/comon/rapdidxml;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/common/comm;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/timesync;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/timesync/user_uart;/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver/livox_ros2_driver
+[1.409s] -- Configured cppcheck exclude dirs and/or files: 
+[1.411s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.411s] -- Configured cpplint exclude dirs and/or files: 
+[1.411s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.411s] -- Added test 'lint_cmake' to check CMake code style
+[1.412s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.413s] -- Added test 'uncrustify' to check C / C++ code style
+[1.413s] -- Configured uncrustify additional arguments: 
+[1.413s] -- Added test 'xmllint' to check XML markup files
+[1.414s] -- Configuring done
+[1.444s] -- Generating done
+[1.446s] -- Build files have been written to: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver
+[1.454s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver' returned '0': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros2_driver -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver
+[1.455s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver -- -j28 -l28
+[1.479s] [  6%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver_node.dir/rclcpp_components/node_main_livox_ros2_driver_node.cpp.o[0m
+[1.479s] [ 12%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lvx_file.cpp.o[0m
+[1.479s] [ 18%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/ldq.cpp.o[0m
+[1.479s] [ 31%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lds_lidar.cpp.o[0m
+[1.479s] [ 37%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lds.cpp.o[0m
+[1.479s] [ 37%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lds_lvx.cpp.o[0m
+[1.479s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lds_hub.cpp.o[0m
+[1.479s] [ 50%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/lddc.cpp.o[0m
+[1.482s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/timesync/user_uart/user_uart.cpp.o[0m
+[1.482s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/livox_ros2_driver/livox_ros2_driver.cpp.o[0m
+[1.482s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/timesync/timesync.cpp.o[0m
+[1.482s] [ 75%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/common/comm/comm_protocol.cpp.o[0m
+[1.482s] [ 81%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/common/comm/gps_protocol.cpp.o[0m
+[1.482s] [ 87%] [32mBuilding CXX object CMakeFiles/livox_ros2_driver.dir/common/comm/sdk_protocol.cpp.o[0m
+[2.931s] [ 93%] [32m[1mLinking CXX executable livox_ros2_driver_node[0m
+[2.997s] [ 93%] Built target livox_ros2_driver_node
+[4.962s] [100%] [32m[1mLinking CXX shared library liblivox_ros2_driver.so[0m
+[5.409s] [100%] Built target livox_ros2_driver
+[5.419s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver' returned '0': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver -- -j28 -l28
+[5.442s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver
+[5.445s] -- Install configuration: ""
+[5.446s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/lib/livox_ros2_driver/livox_ros2_driver_node
+[5.446s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/lib/livox_ros2_driver/livox_ros2_driver_node" to ""
+[5.446s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/library_path.sh
+[5.446s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/library_path.dsv
+[5.446s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/lib/liblivox_ros2_driver.so
+[5.449s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/lib/liblivox_ros2_driver.so" to ""
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/config
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/config/livox_hub_config.json
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/config/livox_lidar.rviz
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/config/livox_hub.rviz
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/config/livox_lidar_config.json
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_lidar_launch.py
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_lidar_composition_launch.py
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_lidar_msg_launch.py
+[5.449s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_hub_rviz_launch.py
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_lidar_rviz_launch.py
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_hub_launch.py
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_hub_msg_launch .py
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/launch/livox_template_launch.py
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/ament_index/resource_index/package_run_dependencies/livox_ros2_driver
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/ament_index/resource_index/parent_prefix_path/livox_ros2_driver
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/ament_prefix_path.sh
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/ament_prefix_path.dsv
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/path.sh
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/environment/path.dsv
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/local_setup.bash
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/local_setup.sh
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/local_setup.zsh
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/local_setup.dsv
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/package.dsv
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/ament_index/resource_index/packages/livox_ros2_driver
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/ament_index/resource_index/rclcpp_components/livox_ros2_driver
+[5.450s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.451s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/cmake/ament_cmake_export_libraries-extras.cmake
+[5.451s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/cmake/livox_ros2_driverConfig.cmake
+[5.451s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/cmake/livox_ros2_driverConfig-version.cmake
+[5.451s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros2_driver/share/livox_ros2_driver/package.xml
+[5.452s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver' returned '0': AMENT_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor:/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2:/home/nesl/UVARC_navigation/sensor_drivers/pixhawk_ws/px4_msgs/install/px4_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros2_driver

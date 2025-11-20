@@ -1,0 +1,16 @@
+<package format="3">
+  <name>sensor_fusion_launch</name>
+  <version>0.1.0</version>
+  <description>Launch files for sensor fusion.</description>
+
+  <maintainer email="han2110@snu.ac.kr">HanyeolLee</maintainer>
+  <license>Apache 2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

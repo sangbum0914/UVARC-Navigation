@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/opt/ros/humble/include/**",
+        "/container_home/jay/Hanyeol/UVARC_ROS2/nesl_vio_ws/src/estimator/include/**",
+        "/container_home/jay/Hanyeol/UVARC_ROS2/nesl_vio_ws/src/sensor_fusion_launch/include/**",
+        "/container_home/jay/Hanyeol/UVARC_ROS2/nesl_vio_ws/src/stereo_tracker/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

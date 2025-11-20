@@ -1,0 +1,43 @@
+[0.004s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_sdk_vendor -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor
+[0.034s] -- The C compiler identification is GNU 11.4.0
+[0.058s] -- The CXX compiler identification is GNU 11.4.0
+[0.061s] -- Detecting C compiler ABI info
+[0.091s] -- Detecting C compiler ABI info - done
+[0.094s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.094s] -- Detecting C compile features
+[0.094s] -- Detecting C compile features - done
+[0.095s] -- Detecting CXX compiler ABI info
+[0.131s] -- Detecting CXX compiler ABI info - done
+[0.134s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.134s] -- Detecting CXX compile features
+[0.134s] -- Detecting CXX compile features - done
+[0.135s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.203s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.278s] -- Configuring done
+[0.279s] -- Generating done
+[0.279s] -- Build files have been written to: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor
+[0.283s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_sdk_vendor -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor
+[0.283s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor -- -j28 -l28
+[0.299s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor -- -j28 -l28
+[0.312s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor
+[0.315s] -- Install configuration: ""
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake/Modules
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake/Modules/Findlivox_sdk.cmake
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/ament_index/resource_index/package_run_dependencies/livox_sdk_vendor
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/ament_index/resource_index/parent_prefix_path/livox_sdk_vendor
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/environment/ament_prefix_path.sh
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/environment/ament_prefix_path.dsv
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/environment/path.sh
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/environment/path.dsv
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/local_setup.bash
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/local_setup.sh
+[0.315s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/local_setup.zsh
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/local_setup.dsv
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/package.dsv
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/ament_index/resource_index/packages/livox_sdk_vendor
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake/livox_sdk_vendor-extras.cmake
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake/livox_sdk_vendorConfig.cmake
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/cmake/livox_sdk_vendorConfig-version.cmake
+[0.316s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_sdk_vendor/share/livox_sdk_vendor/package.xml
+[0.316s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_sdk_vendor

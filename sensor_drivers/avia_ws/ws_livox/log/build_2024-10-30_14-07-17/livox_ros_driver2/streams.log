@@ -1,0 +1,257 @@
+[0.005s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2
+[0.037s] -- The C compiler identification is GNU 11.4.0
+[0.060s] -- The CXX compiler identification is GNU 11.4.0
+[0.063s] -- Detecting C compiler ABI info
+[0.093s] -- Detecting C compiler ABI info - done
+[0.097s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.097s] -- Detecting C compile features
+[0.097s] -- Detecting C compile features - done
+[0.099s] -- Detecting CXX compiler ABI info
+[0.133s] -- Detecting CXX compiler ABI info - done
+[0.136s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.136s] -- Detecting CXX compile features
+[0.136s] -- Detecting CXX compile features - done
+[0.137s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.206s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.250s] -- Found std_msgs: 4.2.4 (/opt/ros/humble/share/std_msgs/cmake)
+[0.263s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.265s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.269s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.274s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.280s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.293s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.416s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.572s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.633s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.642s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[0.643s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.654s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[0.654s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.654s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[0.654s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[0.664s] -- Found PythonExtra: .so  
+[0.692s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.701s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.702s] -- Added test 'lint_cmake' to check CMake code style
+[0.703s] -- Added test 'xmllint' to check XML markup files
+[0.704s] -- Configuring done
+[0.717s] -- Generating done
+[0.718s] -- Build files have been written to: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2
+[0.722s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/src/livox_ros_driver2 -DCMAKE_INSTALL_PREFIX=/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2
+[0.722s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2 -- -j28 -l28
+[0.740s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.744s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.747s] [  5%] Built target ament_cmake_python_copy_livox_ros_driver2
+[0.842s] running egg_info
+[0.842s] creating livox_ros_driver2.egg-info
+[0.842s] writing livox_ros_driver2.egg-info/PKG-INFO
+[0.842s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[0.842s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[0.842s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[0.843s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[0.843s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[0.855s] [  5%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[0.924s] [  7%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o[0m
+[0.924s] [ 10%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o[0m
+[0.924s] [ 10%] Built target livox_ros_driver2__cpp
+[0.929s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.929s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.929s] [ 17%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.945s] [ 20%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_generator_c.so[0m
+[0.962s] [ 20%] Built target livox_ros_driver2__rosidl_generator_c
+[0.967s] [ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[0.967s] [ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[0.967s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.091s] [ 30%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[1.093s] [ 33%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[1.097s] [ 35%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o[0m
+[1.099s] [ 38%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o[0m
+[1.103s] [ 41%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o[0m
+[1.104s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o[0m
+[1.132s] [ 48%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[1.132s] [ 48%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[1.143s] [ 51%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o[0m
+[1.143s] [ 53%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o[0m
+[1.146s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o[0m
+[1.146s] [ 58%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o[0m
+[1.152s] [ 61%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so[0m
+[1.164s] [ 64%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so[0m
+[1.181s] [ 64%] Built target livox_ros_driver2__rosidl_typesupport_c
+[1.187s] [ 64%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c
+[1.209s] [ 66%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so[0m
+[1.228s] [ 66%] Built target livox_ros_driver2__rosidl_typesupport_cpp
+[1.269s] [ 69%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so[0m
+[1.285s] [ 71%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so[0m
+[1.285s] [ 74%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.304s] [ 74%] Built target livox_ros_driver2__rosidl_typesupport_introspection_cpp
+[1.319s] [ 74%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_cpp
+[1.319s] [ 74%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c
+[1.327s] [ 74%] Built target livox_ros_driver2
+[1.335s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[1.606s] [ 76%] Built target livox_ros_driver2__py
+[1.614s] [ 79%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o[0m
+[1.614s] [ 82%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o[0m
+[1.661s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_ros_driver2__rosidl_generator_py.so[0m
+[1.679s] [ 84%] Built target livox_ros_driver2__rosidl_generator_py
+[1.688s] [ 87%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[1.688s] [ 89%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[1.688s] [ 92%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o[0m
+[1.730s] [100%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[1.730s] [100%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[1.730s] [100%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[1.746s] [100%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[1.746s] [100%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[1.746s] [100%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[1.752s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2 -- -j28 -l28
+[1.780s] Invoking command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2
+[1.783s] -- Install configuration: ""
+[1.783s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/rosidl_interfaces/livox_ros_driver2
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_generator_c__visibility_control.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__functions.c
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.c
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__functions.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.h
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.sh
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/library_path.dsv
+[1.784s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so
+[1.785s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_c.so" to ""
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_c.h
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_c.h
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so
+[1.785s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so" to ""
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_msg.hpp
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/custom_point.hpp
+[1.785s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__builder.hpp
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__struct.hpp
+[1.785s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__struct.hpp
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__traits.hpp
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__builder.hpp
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__traits.hpp
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/dds_fastrtps
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_fastrtps_cpp.hpp
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_fastrtps_cpp.hpp
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so
+[1.786s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so" to ""
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.786s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_c.h
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_c.h
+[1.786s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.c
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.c
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so
+[1.787s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_c.so" to ""
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so
+[1.787s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_c.so" to ""
+[1.787s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2
+[1.787s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg
+[1.787s] -- Up-to-date: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__rosidl_typesupport_introspection_cpp.hpp
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__type_support.cpp
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/include/livox_ros_driver2/livox_ros_driver2/msg/detail/custom_point__rosidl_typesupport_introspection_cpp.hpp
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so
+[1.787s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so" to ""
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so
+[1.787s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_typesupport_cpp.so" to ""
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.sh
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/pythonpath.dsv
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-0.0.1-py3.10.egg-info
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-0.0.1-py3.10.egg-info/top_level.txt
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-0.0.1-py3.10.egg-info/SOURCES.txt
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-0.0.1-py3.10.egg-info/dependency_links.txt
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2-0.0.1-py3.10.egg-info/PKG-INFO
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/liblivox_ros_driver2__rosidl_generator_py.so
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point_s.c
+[1.787s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py
+[1.788s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg_s.c
+[1.788s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py
+[1.788s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c
+[1.802s] Listing '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2'...
+[1.802s] Compiling '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/__init__.py'...
+[1.802s] Listing '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg'...
+[1.802s] Compiling '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/__init__.py'...
+[1.802s] Compiling '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_msg.py'...
+[1.802s] Compiling '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/msg/_custom_point.py'...
+[1.804s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.804s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[1.804s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.805s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.805s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/local/lib/python3.10/dist-packages/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_py.so
+[1.805s] -- Set runtime path of "/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/lib/liblivox_ros_driver2__rosidl_generator_py.so" to ""
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.idl
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.idl
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomPoint.msg
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/msg/CustomMsg.msg
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/package_run_dependencies/livox_ros_driver2
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/parent_prefix_path/livox_ros_driver2
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.sh
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/ament_prefix_path.dsv
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.sh
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/environment/path.dsv
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.bash
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.sh
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.zsh
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/local_setup.dsv
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/ament_index/resource_index/packages/livox_ros_driver2
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_generator_cExport.cmake
+[1.805s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_generator_cExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_typesupport_fastrtps_cExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_generator_cppExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_introspection_cExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_cExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_cExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_introspection_cppExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_cppExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2__rosidl_typesupport_cppExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_generator_pyExport.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/export_livox_ros_driver2__rosidl_generator_pyExport-noconfig.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_libraries-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/ament_cmake_export_targets-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake/livox_ros_driver2Config-version.cmake
+[1.806s] -- Installing: /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.xml
+[1.808s] Invoked command in '/home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/nesl/UVARC_navigation/sensor_drivers/avia_ws/ws_livox/build/livox_ros_driver2

@@ -1,0 +1,30 @@
+Calibration results 
+====================
+Camera-system parameters:
+cam0 (/left/image_raw):
+    type: <class 'aslam_cv.libaslam_cv_python.DistortedPinholeCameraGeometry'>
+    distortion: [-0.27216766  0.05883896 -0.00050685 -0.00142805] +- [ 0.00104427  0.00052451  0.00011235  0.0000932 ]
+    projection: [ 290.49076701  289.92878729  320.77901233  197.07804158] +- [ 0.57362824  0.55429811  0.25638802  0.28757703]
+    reprojection error: [-0.000010, -0.000000] +- [0.337864, 0.265846]
+
+cam1 (/right/image_raw):
+    type: <class 'aslam_cv.libaslam_cv_python.DistortedPinholeCameraGeometry'>
+    distortion: [-0.27615008  0.0628326   0.00075753 -0.00115086] +- [ 0.00106825  0.00056687  0.00010934  0.00009066]
+    projection: [ 289.95598344  289.33239815  314.87520596  195.55184313] +- [ 0.57634174  0.55616873  0.25368389  0.28695452]
+    reprojection error: [0.000009, 0.000001] +- [0.294734, 0.240634]
+
+baseline T_1_0:
+    q: [ 0.00472103 -0.00669395 -0.00682684  0.99994315] +- [ 0.00066102  0.00084425  0.00009367]
+    t: [-0.07423738 -0.00028385 -0.00036888] +- [ 0.00020505  0.00020143  0.00052523]
+
+
+
+Target configuration
+====================
+
+  Type: aprilgrid
+  Tags: 
+    Rows: 6
+    Cols: 6
+    Size: 0.088 [m]
+    Spacing 0.0264 [m]

@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>master_package</name>
+  <version>0.0.1</version>
+  <description>Package for managing fast_lio, estimator, and stereo_tracker nodes</description>
+
+  <maintainer email="han2110@snu.ac.kr">HanyeolLee</maintainer>
+  <license>BSD</license>
+
+  <!-- Build dependencies -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>rosidl_default_generators</buildtool_depend>
+
+  <!-- Runtime dependencies -->
+  <!-- <depend>rclpy</depend> -->
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>fast_lio</depend>
+  <depend>estimator</depend>
+  <depend>stereo_tracker</depend>
+
+
+  <exec_depend>rclpy</exec_depend>  
+  <exec_depend>rosidl_default_runtime</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+    <launch>
+      <launch_files/>
+    </launch>
+  </export>
+</package>

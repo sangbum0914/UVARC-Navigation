@@ -1,0 +1,22 @@
+# This configuration file is setting of the sensor module of UVARC sensor research team and the C-track in Chungbuk Univ.
+nav_manager:
+  ros__parameters:
+    threshold_deg: 0.00005                     # ~= 5m at llh = [37 127 0]
+    threshold_std: 0.0000010                   # ~= 10cm at llh = [37 127 0]
+    window_size: 30                            # GPS raw measurement window for the statistical switching
+    # Check point for the switching
+    checkpoints:
+      [36.7281753, 127.443607,
+       36.7281335, 127.4428371,
+       36.7276972, 127.4428557,
+       36.7277243, 127.4439824]
+    T_bgbv:                                    # Transformation: from {vectornav} --> {fixhawk coords}
+      [0.0, 1.0, 0.0, -0.1240,
+       -1.0, 0.0, 0.0, -0.6900,
+       0.0, 0.0, 1.0, -0.3180,
+       0.0, 0.0, 0.0, 1.0]
+    T_bgbl:                                    # Transformation: from {livox_imu} --> {fixhawk coords}
+      [0.0, -1.0, 0.0, -0.1240,
+       -1.0, 0.0, 0.0, -0.7420,
+        0.0, 0.0, -1.0, -0.1790,
+        0.0, 0.0, 0.0, 1.0]
